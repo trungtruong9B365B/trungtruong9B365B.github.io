@@ -67,7 +67,6 @@
  "Analysis &amp; design": "Phân tích &amp; thiết kế",
  "Codes": "Tiêu chuẩn",
  "ASCE 7 (wind &amp; seismic)": "ASCE 7 (gió &amp; động đất)",
- "I'm a Texas real estate agent with Real Broker, LLC. I work part-time with a small number of friends and referrals in the Houston area, in English or Tiếng Việt.": "Mình là chuyên viên giao dịch bất động sản tại Texas, trực thuộc Real Broker, LLC. Mình làm bán thời gian, chủ yếu với bạn bè và người quen giới thiệu ở khu vực Houston, bằng tiếng Việt hoặc tiếng Anh.",
  "This isn't a structural inspection. When a property needs one, I'll tell you to hire a licensed engineer.": "Đây không phải là kiểm định kết cấu. Khi một bất động sản cần kiểm định, mình sẽ khuyên bạn thuê một kỹ sư có giấy phép.",
  "Talk about buying or selling": "Trao đổi về mua hoặc bán nhà",
  "Brokerage": "Công ty môi giới",
@@ -102,7 +101,8 @@
  "Something went wrong. Please email me at": "Đã có lỗi xảy ra. Vui lòng email cho mình tại",
  "Trung Truong, PE — Structural Engineer in Houston": "Trung Truong, PE — Kỹ sư kết cấu tại Houston",
  "HAR profile": "Hồ sơ HAR",
- "Anyone can point out a crack in your future home. With a structural engineer's eye, I'll help you figure out what to ask about it, and when it's worth bringing in an engineer.": "Ai cũng có thể chỉ ra vết nứt trên ngôi nhà tương lai của bạn. Với con mắt của một kỹ sư kết cấu, mình giúp bạn biết nên hỏi gì về vết nứt đó, và khi nào cần mời kỹ sư kiểm tra."
+ "Anyone can point out a crack in your future home. With a structural engineer's eye, I'll help you figure out what to ask about it, and when it's worth bringing in an engineer.": "Ai cũng có thể chỉ ra vết nứt trên ngôi nhà tương lai của bạn. Với con mắt của một kỹ sư kết cấu, mình giúp bạn biết nên hỏi gì về vết nứt đó, và khi nào cần mời kỹ sư kiểm tra.",
+ "I'm a Texas real estate agent with Real Broker, LLC, helping buyers and sellers in the Houston area, in English or Tiếng Việt.": "Mình là chuyên viên giao dịch bất động sản tại Texas, trực thuộc Real Broker, LLC, hỗ trợ khách mua và bán nhà ở khu vực Houston, bằng tiếng Việt hoặc tiếng Anh."
 };
 	var ATTRS = ['alt', 'aria-label', 'data-alt'];
 	var root = document.documentElement;
