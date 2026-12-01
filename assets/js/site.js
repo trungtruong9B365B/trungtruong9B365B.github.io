@@ -24,6 +24,30 @@
 	document.addEventListener('langchange', syncToggle);
 	syncToggle();
 
+	// ---- "Nearly seven years": counted from data-since="YYYY-MM" ----
+	var EN_NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+	var VI_NUM = ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín', 'mười', 'mười một', 'mười hai', 'mười ba', 'mười bốn', 'mười lăm', 'mười sáu', 'mười bảy', 'mười tám', 'mười chín', 'hai mươi'];
+	function yearsPhrase(since, lang) {
+		var p = since.split('-'), now = new Date();
+		var months = (now.getFullYear() - +p[0]) * 12 + (now.getMonth() + 1 - +p[1]);
+		var yrs = Math.floor(months / 12), rest = months % 12;
+		var vi = lang === 'vi', num = vi ? VI_NUM : EN_NUM;
+		function w(n) { return num[n] || String(n); }
+		if (rest >= 9) return (vi ? 'gần ' : 'nearly ') + w(yrs + 1);
+		if (rest <= 2) return w(yrs);
+		return (vi ? 'hơn ' : 'over ') + w(yrs);
+	}
+	function updateYears() {
+		var lang = (window.i18n && window.i18n.lang) || 'en';
+		document.querySelectorAll('[data-since]').forEach(function (el) {
+			var s = yearsPhrase(el.dataset.since, lang);
+			if (el.hasAttribute('data-cap')) s = s.charAt(0).toUpperCase() + s.slice(1);
+			el.textContent = s;
+		});
+	}
+	document.addEventListener('langchange', updateYears);
+	updateYears();
+
 	// ---- Footer year ----
 	var year = document.getElementById('year');
 	if (year) year.textContent = new Date().getFullYear();
