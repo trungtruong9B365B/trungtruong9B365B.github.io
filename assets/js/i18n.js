@@ -110,7 +110,8 @@
  "Amazon HOU1 Fulfillment Center": "Trung tâm xử lý đơn hàng Amazon HOU1",
  "Pipe Support Platform": "Sàn đỡ đường ống",
  "Athens Services MRF &amp; Transfer Station": "Nhà máy phân loại rác &amp; trạm trung chuyển Athens Services",
- "Amazon Robotic Sortation Center": "Trung tâm phân loại hàng bằng robot Amazon"
+ "Amazon Robotic Sortation Center": "Trung tâm phân loại hàng bằng robot Amazon",
+ "Licensed Texas Real Estate Agent": "Chuyên viên giao dịch bất động sản có giấy phép tại Texas"
 };
 	var ATTRS = ['alt', 'aria-label', 'data-alt'];
 	var root = document.documentElement;
