@@ -96,7 +96,6 @@
  "Anyone can point out a crack in your future home. With a structural engineer's eye, I'll help you figure out what to ask about it, and when it's worth bringing in an engineer.": "Ai cũng có thể chỉ ra vết nứt trên ngôi nhà tương lai của bạn. Với con mắt của một kỹ sư kết cấu, mình giúp bạn biết nên hỏi gì về vết nứt đó, và khi nào cần mời kỹ sư kiểm tra.",
  "Ho Chi Minh City → Buffalo": "TP. Hồ Chí Minh → Buffalo",
  "West Covina, CA · Giant warehouses": "West Covina, CA · Nhà kho khổng lồ",
- "Houston, TX · Factory-built structures": "Houston, TX · Công trình làm sẵn trong nhà máy",
  "I grew up in Ho Chi Minh City, and I really don't want to play into the stereotype of the Vietnamese kid who's great at math, but… I'm really good at math. So at 18, with no idea what to do with my future and a dad who's a civil engineer, picking civil engineering was a no-brainer.": "Mình lớn lên ở TP. Hồ Chí Minh. Mình chẳng muốn đúng với hình mẫu “học sinh Việt Nam giỏi toán” chút nào, nhưng… mình học toán giỏi thật. Nên năm 18 tuổi, chưa biết tương lai mình sẽ ra sao, lại có ba là kỹ sư xây dựng, chọn ngành xây dựng là chuyện đương nhiên.",
  "Buffalo won out because it's a strong engineering school, and, honestly, because of the snow. I'd never seen snow in Vietnam, so I figured I'd love it. I arrived in 2014, and when the first snow came that November, I ABSOLUTELY LOVED it… for two hours. In Buffalo, it sticks around until April. I still finished my bachelor's in civil engineering there, but every move since has taken me somewhere warmer.": "Mình chọn Buffalo vì đây là trường kỹ thuật tốt, và nói thật là cũng vì tuyết. Ở Việt Nam mình chưa từng thấy tuyết, nên nghĩ chắc sẽ thích lắm. Mình đến Buffalo năm 2014, và khi trận tuyết đầu mùa rơi vào tháng 11, mình CỰC KỲ MÊ nó… được đúng hai tiếng. Mà ở Buffalo, tuyết kéo dài đến tận tháng 4. Mình vẫn học xong cử nhân xây dựng ở đó, nhưng từ đó đến nay, mỗi lần chuyển đi là mình lại tìm đến nơi ấm hơn.",
  "I'm a Texas real estate agent with Real Broker, LLC, helping buyers and sellers in the Houston area, in English or Vietnamese.": "Mình là chuyên viên giao dịch bất động sản tại Texas, trực thuộc Real Broker, LLC, hỗ trợ khách mua và bán nhà ở khu vực Houston, bằng tiếng Việt hoặc tiếng Anh.",
@@ -111,7 +110,8 @@
  "Pipe Support Platform": "Sàn đỡ đường ống",
  "Athens Services MRF &amp; Transfer Station": "Nhà máy phân loại rác &amp; trạm trung chuyển Athens Services",
  "Amazon Robotic Sortation Center": "Trung tâm phân loại hàng bằng robot Amazon",
- "Licensed Texas Real Estate Agent": "Chuyên viên giao dịch bất động sản có giấy phép tại Texas"
+ "Licensed Texas Real Estate Agent": "Chuyên viên giao dịch bất động sản có giấy phép tại Texas",
+ "Houston, TX · Industrial buildings": "Houston, TX · Công trình công nghiệp"
 };
 	var ATTRS = ['alt', 'aria-label', 'data-alt'];
 	var root = document.documentElement;
