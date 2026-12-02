@@ -46,3 +46,10 @@ Add `?lang=vi` to a link to open the site in Vietnamese.
 
 The two "Texas Real Estate Commission …" links are required by TREC. Keep that exact wording, keep them in English,
 and keep them at 10pt (about 13.3px) or larger.
+
+## Publishing changes (cache busting)
+
+`index.html` and `404.html` load the CSS and JS with a version tag, e.g. `style.css?v=20261202`.
+Whenever you change a file in `assets/`, bump that number (today's date works) in both HTML files.
+Otherwise visitors' browsers may keep using the old saved CSS/JS for a few minutes, and new
+sections can show up unstyled.
