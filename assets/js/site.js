@@ -48,6 +48,38 @@
 	document.addEventListener('langchange', updateYears);
 	updateYears();
 
+	// ---- Journey: dot follows the scroll down the timeline ----
+	var story = document.querySelector('[data-story]');
+	if (story) {
+		var rail = story.querySelector('.story__rail');
+		var stops = Array.prototype.slice.call(story.querySelectorAll('.story__stop'));
+		var MARK = 19; // center of each stop's circle, from the top of the stop
+		var first = 0, last = 0;
+		var layout = function () {
+			first = stops[0].offsetTop + MARK;
+			last = stops[stops.length - 1].offsetTop + MARK;
+			rail.style.top = first + 'px';
+			rail.style.height = (last - first) + 'px';
+		};
+		var update = function () {
+			var y = Math.max(first, Math.min(last, window.innerHeight * 0.5 - story.getBoundingClientRect().top));
+			rail.style.setProperty('--progress', (y - first) + 'px');
+			stops.forEach(function (s) { s.classList.toggle('is-reached', s.offsetTop + MARK <= y + 1); });
+		};
+		var queued = false;
+		var onScroll = function () {
+			if (queued) return; queued = true;
+			requestAnimationFrame(function () { queued = false; update(); });
+		};
+		var relayout = function () { layout(); update(); };
+		window.addEventListener('scroll', onScroll, { passive: true });
+		window.addEventListener('resize', relayout);
+		window.addEventListener('load', relayout);
+		document.addEventListener('langchange', relayout);
+		if (document.fonts && document.fonts.ready) document.fonts.ready.then(relayout);
+		relayout();
+	}
+
 	// ---- Footer year ----
 	var year = document.getElementById('year');
 	if (year) year.textContent = new Date().getFullYear();
@@ -97,7 +129,7 @@
 
 	// ---- Gentle reveal on scroll ----
 	if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-		var els = document.querySelectorAll('.section__head, .about > *, .project, .mini, .toolbox, .realestate > *, .hobby, .contact > *');
+		var els = document.querySelectorAll('.section__head, .project, .mini, .toolbox, .realestate > *, .hobby, .contact > *');
 		var io = new IntersectionObserver(function (entries) {
 			entries.forEach(function (en) {
 				if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }

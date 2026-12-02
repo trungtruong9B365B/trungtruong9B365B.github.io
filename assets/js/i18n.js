@@ -30,12 +30,6 @@
  "Sheet S-001": "Bản vẽ S-001",
  "Scale 1:1": "Tỷ lệ 1:1",
  "The journey so far": "Chặng đường của mình",
- "B.S. Civil Engineering": "Cử nhân Kỹ thuật Xây dựng",
- "M.S. Structural Engineering": "Thạc sĩ Kỹ thuật Kết cấu",
- "Structural Designer, HSA &amp; Associates": "Kỹ sư thiết kế kết cấu, HSA &amp; Associates",
- "Project Engineer, JRMA": "Kỹ sư dự án, JRMA",
- "Licensed Professional Engineer": "Kỹ sư chuyên nghiệp có giấy phép (PE)",
- "State of Texas": "Tiểu bang Texas",
  "Recent work": "Dự án tiêu biểu",
  "View larger": "Xem ảnh lớn",
  "JRMA · Escondido, CA · High-seismic zone": "JRMA · Escondido, CA · Vùng động đất mạnh",
@@ -94,8 +88,6 @@
  "Trung Truong, PE — Structural Engineer in Houston": "Trung Truong, PE — Kỹ sư kết cấu tại Houston",
  "HAR profile": "Hồ sơ HAR",
  "Anyone can point out a crack in your future home. With a structural engineer's eye, I'll help you figure out what to ask about it, and when it's worth bringing in an engineer.": "Ai cũng có thể chỉ ra vết nứt trên ngôi nhà tương lai của bạn. Với con mắt của một kỹ sư kết cấu, mình giúp bạn biết nên hỏi gì về vết nứt đó, và khi nào cần mời kỹ sư kiểm tra.",
- "Ho Chi Minh City → Buffalo": "TP. Hồ Chí Minh → Buffalo",
- "West Covina, CA · Giant warehouses": "West Covina, CA · Nhà kho khổng lồ",
  "I grew up in Ho Chi Minh City, and I really don't want to play into the stereotype of the Vietnamese kid who's great at math, but… I'm really good at math. So at 18, with no idea what to do with my future and a dad who's a civil engineer, picking civil engineering was a no-brainer.": "Mình lớn lên ở TP. Hồ Chí Minh. Mình chẳng muốn đúng với hình mẫu “học sinh Việt Nam giỏi toán” chút nào, nhưng… mình học toán giỏi thật. Nên năm 18 tuổi, chưa biết tương lai mình sẽ ra sao, lại có ba là kỹ sư xây dựng, chọn ngành xây dựng là chuyện đương nhiên.",
  "Buffalo won out because it's a strong engineering school, and, honestly, because of the snow. I'd never seen snow in Vietnam, so I figured I'd love it. I arrived in 2014, and when the first snow came that November, I ABSOLUTELY LOVED it… for two hours. In Buffalo, it sticks around until April. I still finished my bachelor's in civil engineering there, but every move since has taken me somewhere warmer.": "Mình chọn Buffalo vì đây là trường kỹ thuật tốt, và nói thật là cũng vì tuyết. Ở Việt Nam mình chưa từng thấy tuyết, nên nghĩ chắc sẽ thích lắm. Mình đến Buffalo năm 2014, và khi trận tuyết đầu mùa rơi vào tháng 11, mình CỰC KỲ MÊ nó… được đúng hai tiếng. Mà ở Buffalo, tuyết kéo dài đến tận tháng 4. Mình vẫn học xong cử nhân xây dựng ở đó, nhưng từ đó đến nay, mỗi lần chuyển đi là mình lại tìm đến nơi ấm hơn.",
  "I'm a Texas real estate agent with Real Broker, LLC, helping buyers and sellers in the Houston area, in English or Vietnamese.": "Mình là chuyên viên giao dịch bất động sản tại Texas, trực thuộc Real Broker, LLC, hỗ trợ khách mua và bán nhà ở khu vực Houston, bằng tiếng Việt hoặc tiếng Anh.",
@@ -110,8 +102,16 @@
  "Pipe Support Platform": "Sàn đỡ đường ống",
  "Athens Services MRF &amp; Transfer Station": "Nhà máy phân loại rác &amp; trạm trung chuyển Athens Services",
  "Amazon Robotic Sortation Center": "Trung tâm phân loại hàng bằng robot Amazon",
- "Licensed Texas Real Estate Agent": "Chuyên viên giao dịch bất động sản có giấy phép tại Texas",
- "Houston, TX · Industrial buildings": "Houston, TX · Công trình công nghiệp"
+ "The plan": "Kế hoạch",
+ "Off to Buffalo": "Lên đường đến Buffalo",
+ "Chasing warmer weather": "Đi tìm nơi ấm hơn",
+ "Ho Chi Minh City, Vietnam": "TP. Hồ Chí Minh, Việt Nam",
+ "B.S. Civil Engineering, University at Buffalo (2018)": "Cử nhân Kỹ thuật Xây dựng, University at Buffalo (2018)",
+ "M.S. Structural Engineering, Virginia Tech (2019)": "Thạc sĩ Kỹ thuật Kết cấu, Virginia Tech (2019)",
+ "Structural Designer, HSA &amp; Associates (2020)": "Kỹ sư thiết kế kết cấu, HSA &amp; Associates (2020)",
+ "Project Engineer, JRMA (2022)": "Kỹ sư dự án, JRMA (2022)",
+ "Licensed Professional Engineer, Texas (2023)": "Kỹ sư chuyên nghiệp có giấy phép (PE), Texas (2023)",
+ "Licensed Texas Real Estate Agent, Real Broker, LLC": "Chuyên viên giao dịch bất động sản có giấy phép tại Texas, Real Broker, LLC"
 };
 	var ATTRS = ['alt', 'aria-label', 'data-alt'];
 	var root = document.documentElement;
